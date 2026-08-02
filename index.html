@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Miguel Ángel Mosquera | UX/UI Designer &amp; Developer</title>
+    <meta
+      name="description"
+      content="Portafolio de Miguel Ángel Mosquera, estudiante de Ingeniería Multimedia enfocado en UX/UI, desarrollo web y experiencias digitales interactivas."
+    />
+    <meta name="author" content="Miguel Ángel Mosquera" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Miguel Ángel Mosquera | UX/UI Designer & Developer" />
+    <meta
+      property="og:description"
+      content="Portafolio de Miguel Ángel Mosquera, estudiante de Ingeniería Multimedia enfocado en UX/UI, desarrollo web y experiencias digitales interactivas."
+    />
+    <meta property="og:locale" content="es_CO" />
+    <meta property="og:image" content="/og-cover.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Miguel Ángel Mosquera | UX/UI Designer & Developer" />
+    <meta
+      name="twitter:description"
+      content="Portafolio de Miguel Ángel Mosquera, estudiante de Ingeniería Multimedia enfocado en UX/UI, desarrollo web y experiencias digitales interactivas."
+    />
+    <meta name="twitter:image" content="/og-cover.jpg" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Miguel Ángel Mosquera",
+        "jobTitle": "UX/UI Designer & Developer",
+        "description": "Estudiante de último semestre de Ingeniería Multimedia enfocado en UX/UI, desarrollo web y experiencias digitales interactivas.",
+        "url": "https://miguel-mosquera-portfolio.vercel.app",
+        "knowsAbout": ["UX/UI Design", "Frontend Development", "Interactive Experiences", "Unity", "Figma"]
+      }
+    </script>
+
+    <script>
+      // Evita el parpadeo de tema incorrecto antes de que React monte
+      (function () {
+        try {
+          var stored = localStorage.getItem('portfolio-theme');
+          var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

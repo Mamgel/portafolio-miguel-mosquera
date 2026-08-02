@@ -1,0 +1,12 @@
+.about__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  max-width: 68ch;
+}
+
+.about__content p {
+  font-size: var(--fs-body-lg);
+  color: var(--color-text-secondary);
+  line-height: 1.75;
+}
